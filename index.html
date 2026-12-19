@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrackVision | Surface Crack Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Crack<span>Vision</span></div>
+    <div class="nav-tag">SURFACE INSPECTION</div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <p class="eyebrow">INTELLIGENT CRACK INSPECTION</p>
+        <h1>Surface Crack <span>Detection</span></h1>
+        <p class="subtitle">
+            Upload a concrete surface image and let our trained
+            deep learning model analyze it for visible cracks.
+        </p>
+    </section>
+
+    <section class="workspace">
+
+        <div class="upload-card">
+            <h2>Upload Surface Image</h2>
+            <p class="muted">Choose an image to begin analysis.</p>
+
+            <label for="imageInput" class="drop-zone" id="dropZone">
+                <div class="upload-icon">↑</div>
+                <h3>Drag and drop your image</h3>
+                <p>or <span>browse files</span></p>
+                <small>JPG, JPEG or PNG · Maximum 10 MB</small>
+            </label>
+
+            <input type="file" id="imageInput" accept="image/*" hidden>
+
+            <div class="preview-container" id="previewContainer">
+                <img id="previewImage" alt="Selected surface image">
+                <button id="removeButton" class="remove-button" type="button">
+                    Remove image
+                </button>
+            </div>
+
+            <button id="analyzeButton" class="analyze-button" disabled>
+                Analyze Surface
+            </button>
+
+            <p id="statusMessage" class="status-message">
+                Upload an image to start.
+            </p>
+        </div>
+
+        <div class="result-card">
+            <h2>Analysis Results</h2>
+            <p class="muted">Your model's prediction will appear here.</p>
+
+            <div id="emptyResult" class="empty-result">
+                <div class="result-symbol">⌕</div>
+                <h3>Awaiting Analysis</h3>
+                <p>Upload a surface image and click Analyze Surface.</p>
+            </div>
+
+            <div id="resultContent" class="result-content">
+                <div id="resultBadge" class="result-badge"></div>
+
+                <div class="confidence-heading">
+                    <span>Confidence</span>
+                    <strong id="confidenceValue">0%</strong>
+                </div>
+
+                <div class="progress-track">
+                    <div id="confidenceBar" class="progress-bar"></div>
+                </div>
+
+                <p id="resultDescription" class="result-description"></p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="info-section">
+        <h2>How It Works</h2>
+        <div class="info-grid">
+            <div class="info-item">
+                <span>01</span>
+                <h3>Upload</h3>
+                <p>Select a concrete surface image.</p>
+            </div>
+            <div class="info-item">
+                <span>02</span>
+                <h3>Analyze</h3>
+                <p>The CNN model processes the image.</p>
+            </div>
+            <div class="info-item">
+                <span>03</span>
+                <h3>Result</h3>
+                <p>View the predicted crack status and confidence.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>CrackVision | Deep Learning Based Surface Crack Detection</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
