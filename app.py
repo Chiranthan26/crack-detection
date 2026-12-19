@@ -115,20 +115,5 @@ async def predict(file: UploadFile = File(...)):
         "confidence": round(confidence, 2),
         "score": round(score, 4)
     }
-if __name__ == "__main__":
-    print("Starting CrackVision...")
 
-    threading.Timer(
-        2,
-        lambda: webbrowser.open("http://127.0.0.1:8000")
-    ).start()
-
-    if __name__ == "__main__":
-    print("Starting CrackVision...")
-
-    uvicorn.run(
-        app,
-        host="127.0.0.1",
-        port=8000,
-        reload=False
-    )
+   
