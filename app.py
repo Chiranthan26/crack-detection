@@ -123,9 +123,12 @@ if __name__ == "__main__":
         lambda: webbrowser.open("http://127.0.0.1:8000")
     ).start()
 
+    if __name__ == "__main__":
+    print("Starting CrackVision...")
+
     uvicorn.run(
         app,
         host="127.0.0.1",
         port=8000,
         reload=False
-    )git --version
+    )
